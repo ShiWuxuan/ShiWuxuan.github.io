@@ -31,6 +31,18 @@ I am a Ph.D. student in <a href="https://cs.whu.edu.cn/">School of Computer Scie
 
 # 📝 Publications 
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/LCC.png' alt="Overview of the proposed lifelong clothes-changing person re-identification framework" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Towards Realistic Lifelong Re-identification: Identity Recurrence with Changing Clothes](https://openreview.net/forum?id=R16bvfNfld)
+
+**Wuxuan Shi\***, Zhijie Lu\*, He Li, Mang Ye
+
+[**Code**](https://github.com/joyner-7/LCC_ReID)
+- Introducing a realistic lifelong cloth-changing person re-identification setting with recurring identities, identity-clothing disentanglement, and dynamic identity-anchor alignment.
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCAI 2025</div><img src='images/PKA.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
