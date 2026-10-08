@@ -23,6 +23,8 @@ I am a Ph.D. student in <a href="https://cs.whu.edu.cn/">School of Computer Scie
 
 
 # 🔥 News
+- *2026.10*: &nbsp;🎉🎉 One paper is accepted by **IEEE TPAMI**!
+- *2026.09*: &nbsp;🎉🎉 One paper is accepted by **NeurIPS 2026**!
 - *2026.05*: &nbsp;🎉🎉 I am honored to receive the **ICML 2026 Golden Reviewer** award!
 - *2026.04*: &nbsp;🎉🎉 One paper is accepted by **ICML 2026**!
 - *2025.11*: &nbsp;🎉🎉 One paper is accepted by **IEEE TMM**!
@@ -30,6 +32,28 @@ I am a Ph.D. student in <a href="https://cs.whu.edu.cn/">School of Computer Scie
 - *2025.04*: &nbsp;🎉🎉 One paper is accepted by **IJCAI 2025**!
 
 # 📝 Publications 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TPAMI 2026</div><img src='images/CIGRE.png' alt="Overview of CIGRE dynamic geometric alignment and cross-camera identity consolidation" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Camera-Incremental Person Re-Identification via Geometric Representation Evolution**
+
+Mang Ye, Shipeng Zhang, **Wuxuan Shi**, Zhijie Lu, Xingyu Gao, He Li
+
+- A camera-incremental person re-identification framework that preserves global feature geometry while consolidating recurring identities across newly deployed cameras.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/PRISM.png' alt="Overview of PRISM spectral pruning and orthogonal reconstruction for merging task-specific LoRA adapters" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**PRISM: Spectral Pruning and Reconstruction for Parameter-Efficient Model Merging of MLLMs**
+
+**Wuxuan Shi**, Haotian Chen, He Li, Qiang Yang, Mang Ye
+
+- A data-free framework for parameter-efficient MLLM model merging that spectrally prunes low-energy noise and orthogonally reconstructs high-energy task updates.
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/LCC.png' alt="Overview of the proposed lifelong clothes-changing person re-identification framework" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
