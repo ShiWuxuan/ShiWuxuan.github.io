@@ -40,6 +40,7 @@ I am a Ph.D. student in <a href="https://cs.whu.edu.cn/">School of Computer Scie
 
 Mang Ye, Shipeng Zhang, **Wuxuan Shi**, Zhijie Lu, Xingyu Gao, He Li
 
+[**Code**](https://github.com/Shipeng-Zhang/TPAMI-CIReID)
 - A camera-incremental person re-identification framework that preserves global feature geometry while consolidating recurring identities across newly deployed cameras.
 </div>
 </div>
@@ -51,6 +52,7 @@ Mang Ye, Shipeng Zhang, **Wuxuan Shi**, Zhijie Lu, Xingyu Gao, He Li
 
 **Wuxuan Shi**, Haotian Chen, He Li, Qiang Yang, Mang Ye
 
+[**Code**](https://github.com/ShiWuxuan/PRISM)
 - A data-free framework for parameter-efficient MLLM model merging that spectrally prunes low-energy noise and orthogonally reconstructs high-energy task updates.
 </div>
 </div>
