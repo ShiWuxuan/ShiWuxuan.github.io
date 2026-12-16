@@ -36,7 +36,7 @@ I am a Ph.D. student in <a href="https://cs.whu.edu.cn/">School of Computer Scie
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TPAMI 2026</div><img src='images/CIGRE.png' alt="Overview of CIGRE dynamic geometric alignment and cross-camera identity consolidation" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-**Camera-Incremental Person Re-Identification via Geometric Representation Evolution**
+[Camera-Incremental Person Re-Identification via Geometric Representation Evolution](https://ieeexplore.ieee.org/abstract/document/11733344/)
 
 Mang Ye, Shipeng Zhang, **Wuxuan Shi**, Zhijie Lu, Xingyu Gao, He Li
 
@@ -47,7 +47,7 @@ Mang Ye, Shipeng Zhang, **Wuxuan Shi**, Zhijie Lu, Xingyu Gao, He Li
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/PRISM.png' alt="Overview of PRISM spectral pruning and orthogonal reconstruction for merging task-specific LoRA adapters" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-**PRISM: Spectral Pruning and Reconstruction for Parameter-Efficient Model Merging of MLLMs**
+[PRISM: Spectral Pruning and Reconstruction for Parameter-Efficient Model Merging of MLLMs](https://openreview.net/pdf/4ad1d954113586ca411e71df63078a74e39b2db6.pdf)
 
 **Wuxuan Shi**, Haotian Chen, He Li, Qiang Yang, Mang Ye
 
